@@ -50,4 +50,4 @@ Trace: button → `POST /api/submit` → `rows` array in memory → `fakeAI()` i
 `npm run lint`, `npm test`, `npm run build`, `npm run typecheck`, and, with Compose running, `DATABASE_URL=postgres://demo:demo@localhost:5432/desk npm run test:e2e`.
 
 ## Known gaps
-Nothing has been run yet. No lockfile or screenshots. Demo-only Basic auth. The e2e test is API-level, not browser-level. Timeout, malformed output and auth have unit tests; the retry-to-manual-review path has none.
+CI passes lint, unit tests, production build, type check, Docker Compose startup and the API end-to-end test. No lockfile, screenshots or browser-level testing yet. Sign-in is demo-only Basic auth. The retry-to-manual-review path has no test.
