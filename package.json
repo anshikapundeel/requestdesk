@@ -1,0 +1,4 @@
+{"name":"requestdesk","private":true,"type":"module",
+"scripts":{"dev":"next dev","build":"next build","start":"next start","worker":"tsx worker.ts","migrate":"tsx migrate.ts","typecheck":"tsc --noEmit","lint":"eslint lib tests app *.ts","test":"tsx --test tests/unit.test.ts","test:e2e":"tsx --test tests/e2e.test.ts"},
+"dependencies":{"next":"^15","react":"^19","react-dom":"^19","pg":"^8","zod":"^3","tsx":"^4"},
+"devDependencies":{"typescript":"^5","@types/node":"^22","@types/react":"^19","@types/pg":"^8","eslint":"^9","typescript-eslint":"^8"}}

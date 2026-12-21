@@ -1,0 +1,12 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install && npm run lint && npm test && npm run build && npm run typecheck
+      - run: docker compose up -d --build && timeout 90 sh -c 'until curl -sf localhost:3000/api/health; do sleep 2; done'
+      - run: DATABASE_URL=postgres://demo:demo@localhost:5432/desk npm run test:e2e
